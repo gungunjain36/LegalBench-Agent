@@ -1,0 +1,938 @@
+[
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Verso Corp.\nCompany Description: After the Internal Reorganization, Verso is the sole member of Verso Holding LLC, which is the sole member of Verso Paper Holding LLC. As used in this report, the term \"Verso Holding\" refers to Verso Holding LLC, and the term \"Verso Paper\" refers to Verso Paper Holding LLC. Prior to the Internal Reorganization, Verso was the sole member of Verso Paper Finance Holdings One LLC, which was the sole member of Verso Paper Finance Holdings LLC, which was the sole member of Verso Paper Holdings LLC. We\n\nBill Title: To direct the Secretary of Labor to issue an occupational safety and health standard that requires covered employers within the health care and social service industries to develop and implement a comprehensive workplace violence prevention plan, and for other purposes.\nBill Summary: Workplace Violence Prevention for Health Care and Social Service Workers Act\n\nThis bill requires the Department of Labor to address workplace violence in the health care and social service sectors. Specifically, Labor must promulgate an occupational safety and health standard that requires certain employers in the health care and social service sectors, as well as employers in sectors that conduct activities similar to the activities in the health care and social service sectors, to develop and \n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: International Flavors & Fragrances, Inc.\nCompany Description: When used in this report, the terms \"IFF,\" \"the Company,\"  We are a leading innovator of sensory experiences that move the world. We co-create unique products that consumers taste, smell, or feel in fine fragrances and beauty, detergents and household goods, and food and beverages. Our approximately 7,300 team members globally take advantage of our capabilities in consumer insights, research and product development (\"R & D\"), creative expertise and customer intimacy to partner with our customers\n\nBill Title: Making appropriations for the Department of Transportation, and Housing and Urban Development, and related agencies for the fiscal year ending September 30, 2019, and for other purposes.\nBill Summary:  This bill provides FY2019 appropriations for the Department of Transportation (DOT), the Department of Housing and Urban Development (HUD), and several related agencies. It includes both discretionary and mandatory funding, with most of the DOT budget being mandatory spending from the Highway Trust Fund. It also prohibits the use of funds for certain activities, such as purchasing first class or premium airline travel, and provides compensation for federal employees furloughed as a result of a \n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Except as provided herein, neither party shall be liable for any special, incidental, indirect, punitive or consequential damages, regardless of the form of action, whether in contract or tort, including negligence, even if such party has been advised of the possibility of such damages. In no event shall the liability of either party to the other exceed the total amount paid or payable by the client under this Agreement.\n\nQuestion: Does the clause waive damages?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Except to the extent preempted by Employee Retirement Income Security Act of 1974, as amended (\"ERISA\"), all rights hereunder shall be governed by and construed in accordance with the laws of the State of New York without regard to its rules governing conflicts of laws, or the rules of any other jurisdiction which would cause the laws of any jurisdiction other than the State of New York to apply.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be interpreted, construed and enforced in all respects in accordance with the laws of the State of Illinois, except with regards to its rules regarding choice of law.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be construed, and the respective rights of the Parties determined, according to the substantive law of the State of Delaware notwithstanding the provisions governing conflict of laws under such Delaware law to the contrary, except matters of intellectual property law which shall be determined in accordance with the intellectual property laws relevant to the intellectual property in question.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by the laws of the State of California, without regard to the conflicts of law provisions of any jurisdiction.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement may be terminated as follows:<omitted>(d) by any party if the SMBC Unit-Holders cease to hold any Partnership Interests as a result of sale or transfer pursuant to Section 12.4 of this Agreement or Section 8.4 of the Moelis Holdings Agreement, such termination to be effective six (6) months following the date on which the other parties receive written notice of such party's election to terminate this Agreement;\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Dick's Sporting Goods, Inc.\nCompany Description: \"us\" and \"our\" unless specified otherwise) is a leading omni-channel sporting goods retailer offering an extensive assortment of authentic, high-quality sports equipment, apparel, footwear and accessories through a blend of dedicated associates, in-store services and unique specialty shop-in-shops. The Company also owns and operates Golf Galaxy and Field & Stream stores, and Dick's Team Sports HQ, an all-in-one youth sports digital platform offering scheduling, communications and live scorekeepi\n\nBill Title: A bill to provide for restoration, economic development, recreation, and conservation on Federal lands in Northern California, and for other purposes.\nBill Summary: Northwest California Wilderness, Recreation, and Working Forests Act\n\nThis bill sets forth provisions concerning the restoration, economic development, and conservation of, and recreational access to, certain public lands in Northern California.\n\nThe bill establishes\n\n the South Fork Trinity-Mad River Restoration Area, the Northwest California Public Lands Remediation Partnership, the Trinity Lake and Del Norte County visitor centers, the Horse Mountain Special Management Area, the Elk Camp Ridg\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Aegion Corp.\nCompany Description: Aegion combines innovative technologies with market leading expertise to maintain, rehabilitate and strengthen pipelines and other infrastructure around the world. Since 1971, we have played a pioneering role in finding transformational solutions to rehabilitate aging infrastructure, primarily pipelines in the wastewater, water, energy, mining and refining industries. We also maintain the efficient operation of refineries and other industrial facilities and provide innovative solutions for the s\n\nBill Title: To improve the design and construction of diplomatic posts, and for other purposes.\nBill Summary: Improving Embassy Design and Security Act\n\nThis bill amends procedures related to Department of State overseas construction to reduce costs.\n\nFor any new embassy or consulate compound construction projects, the State Department may use a non-standard design only after consulting Congress. The State Department shall justify the choice to use such a design and provide documentation of the full lifecycle costs and the project's completion date, compared to the project if it used a standard design.\n\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the laws of the State of Connecticut, U.S.A. without regard to its conflict of taws provision.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Notwithstanding the foregoing, in the event ExxonMobil decides not to prosecute, defend, enforce, maintain or decides to abandon any Program Patent, then ExxonMobil will provide notice thereof to FCE, and FCE will then have the right, but not the obligation, to prosecute or maintain the Program Patent and sole responsibility for the continuing costs, taxes, legal fees, maintenance fees and other fees associated with that Program Patent.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement and its formation, operation and performance shall be governed, construed, performed, and enforced in accordance with the laws of the State of California.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: After the expiry of the five (5) year period, if a Party intends to sell any or all of its shares of the JVC (the \"Transferor\"), it shall first make an offer by a written notice to the other Parties (the \"Transferee\") to purchase such shares and the other Parties shall have the right to purchase the offered shares in proportion of their existing shareholding. .\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement will come into force on the [date of its execution]6 and will continue in force [indefinitely, unless and until terminated in accordance with Clause [5] / until [date] [event], upon which it will terminate automatically, unless terminated in accordance with Clause [5]]. Upon termination: (b) all the provisions of this Agreement will cease to have effect, save that the following provisions of this Agreement will survive and continue to have effect (in accordance with their terms or otherwise indefinitely): Clauses [1, 3, 5.2 to 5.4, and 6]. \n\nQuestion: Does this clause satisfy the legal condition described in the task 'contract_nli_confidentiality_of_agreement'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "contract_nli_confidentiality_of_agreement"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: We have the right to terminate this Agreement effective upon delivery of notice of termination to you, if:<omitted>(8) you are involved in any action that is likely to adversely affect the reputation of the Company, the Franchise, and/or the goodwill associated with the Marks;\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed in all respects, including validity, interpretation, and effect, by, and construed in accordance with, the laws of the State of Delaware executed and to be performed wholly within the State of Delaware, without giving effect to the choice of law or conflict of law principles thereof or of any other jurisdiction to the extent that such principles would require or permit the application of the laws of another jurisdiction.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Allegiance Bancshares, Inc. (Texas)\nCompany Description: Allegiance Bancshares, Inc. is a Texas corporation and registered bank holding company headquartered in Houston, Texas. Through our wholly-owned subsidiary, Allegiance Bank, we provide a diversified range of commercial banking services primarily to small to medium-sized businesses within the Houston region, professionals and individual customers. Our super-community banking strategy, which is described in more detail below, is designed to foster strong customer relationships while benefitting fr\n\nBill Title: A bill to require the Securities and Exchange Commission and certain Federal agencies to carry out a study relating to accounting standards, and for other purposes.\nBill Summary: Continued Encouragement for Consumer Lending Act \n\nThis bill directs the Securities and Exchange Commission and federal financial regulators to report on the implementation of the Current Expected Credit Losses (CECL) accounting standard and its impact on credit availability, capital requirements, and financial institutions. Required compliance with the CECL standard is delayed until one year after submission of this report.\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Advanced Micro Devices, Inc.\nCompany Description: any amounts in addition to what has been already accrued by AMD for future remediation costs under clean-up orders will not be material; we expect to file future patent applications in both the United States and abroad on significant inventions, as we deem appropriate; anticipated increase in costs related to enhancing, implementing and monitoring information security controls, remediating any data security breaches and addressing related litigation, mitigating reputational harm and compliance w\n\nBill Title: A bill to direct the Secretary of Energy to establish certain demonstration grant programs relating to the demonstration of advanced distribution systems, smart water heaters, vehicle-to-grid integration, and granular retail electricity pricing, and for other purposes.\nBill Summary: Distributed Energy Demonstration Act of 2019\n\nThis bill establishes several renewable energy and energy efficiency grant programs.\n\nSpecifically, the bill requires the Department of Energy (DOE) to establish grant programs for\n\n advancing the integration and optimization of distributed energy resources (e.g., smaller power sources that can be aggregated to provide power, such as rooftop solar panels) into the electric energy grid; demonstrating the use of household hot water heaters as energy st\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by, construed, and enforced in accordance with the laws of the State of Texas, without regard to choice of law principles that would require the application of the laws of any other jurisdiction.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Neoforma shall not enter into, and shall cause its Affiliates to not enter into, any agreement with a third party for the on-line listing of Laboratory Products on a VerticalNet Competitor or place any Link to a VerticalNet Competitor on the Neoforma Sites.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Ciena Corp.\nCompany Description: our ability to forecast accurately demand for our products for purposes of inventory purchase practices;  the impact of pricing pressure and price erosion that we regularly encounter in our markets; \u2022  the continued availability, on commercially reasonable terms, of software and other technology under third-party licenses; \u2022 the potential failure to maintain the security of confidential, proprietary or otherwise sensitive business information or systems or to protect against cyber attacks; \u2022  th\n\nBill Title: To establish a National Full Employment Trust Fund to create employment opportunities for the unemployed, and for other purposes.\nBill Summary: Humphrey-Hawkins 21st Century Full Employment and Training Act of 2019 or the Jobs for All Act\n\nThis bill creates the National Full Employment Trust Fund to fund employment opportunity grants for the purpose of achieving full employment. The grant program is to be administered by the Department of Labor and funded by a tax on securities transactions and loans from the Federal Reserve System. Labor shall make grants to public and nonprofit entities to create employment opportunities and free-stan\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: RemainCo shall have the right to use the SpinCo House Marks in connection with the operation of the RemainCo Business for a limited period of 270 days following the Distribution Date.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed in accordance with the laws of the State of New York without regard to conflict of laws principles.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed and construed in accordance with the laws of Maryland, without regard to its choice of law rules.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Aegion Corp.\nCompany Description: Aegion combines innovative technologies with market leading expertise to maintain, rehabilitate and strengthen pipelines and other infrastructure around the world. Since 1971, we have played a pioneering role in finding transformational solutions to rehabilitate aging infrastructure, primarily pipelines in the wastewater, water, energy, mining and refining industries. We also maintain the efficient operation of refineries and other industrial facilities and provide innovative solutions for the s\n\nBill Title: To ensure that persons who form corporations or limited liability companies in the United States disclose the beneficial owners of those corporations or limited liability companies, in order to prevent wrongdoers from exploiting United States corporations and limited liability companies for criminal gain, to assist law enforcement in detecting, preventing, and punishing terrorism, money laundering, and other misconduct involving United States corporations and limited liability companies, and for other purposes.\nBill Summary: Corporate Transparency Act of 2019 \n\nThis bill requires certain new and existing small corporations and limited liability companies to disclose information about their beneficial owners. A beneficial owner is an individual who (1) exercises substantial control over a corporation or limited liability company, (2) owns 25% or more of the interest in a corporation or limited liability company, or (3) receives substantial economic benefits from the assets of a corporation or limited liability compan\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: 6. In addition, each party agrees that it will not (and direct its employees and representatives not to) disclose  (i) to any person either the fact that discussions or negotiations are taking place concerning one or more possible transactions between the parties or  (ii) any of the terms, conditions or other facts with respect to any such possible transactions, including the status thereof. \n\nQuestion: Does this clause satisfy the legal condition described in the task 'contract_nli_confidentiality_of_agreement'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_nli_confidentiality_of_agreement"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Amazon.com, Inc.\nCompany Description: We are guided by four principles: customer obsession rather than competitor focus, passion for invention, commitment to operational excellence, and long-term thinking. In each of our segments, we serve our primary customer sets, consisting of consumers, sellers, developers, enterprises, and content creators. In addition, we provide services, such as advertising to sellers, vendors, publishers, and authors, through programs such as sponsored ads, display, and video advertising.  We serve consumer\n\nBill Title: A bill to reauthorize the Integrated Coastal and Ocean Observation System Act of 2009, to clarify the authority of the Administrator of the National Oceanic and Atmospheric Administration with respect to post-storm assessments, and to require the establishment of a National Water Center, and for other purposes.\nBill Summary: Coordinated Ocean Observations and Research Act of 2019\n\nThis bill reauthorizes through FY2024 and revises the Integrated Coastal and Ocean Observation System (IOOS), which is a network of federal and regional entities that provide information about the nation's coasts, oceans, and Great Lakes, as well as new tools and forecasts to improve safety, enhance the economy, and protect the environment.\n\nThe bill revises the authority of the National Oceanic and Atmospheric Administration (NOAA) to con\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: In the event that any dispute arises between the parties under this Agreement that cannot be resolved through good faith negotiations within thirty (30) days, such dispute shall be escalated to senior management of each party for resolution. If senior management is unable to resolve such dispute within thirty (30) days after escalation, either party may pursue any available legal remedies.\n\nQuestion: Does the clause discuss how disputes may be escalated?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement will be governed by and construed in accordance with the laws of England and Wales, without regard to conflict of laws principles.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: BJ's Restaurants, Inc.\nCompany Description: the total domestic capacity for our restaurants;  expectations for consumer spending on casual dining restaurant occasions; \u2022  the availability and cost of key commodities and labor used in our restaurants and brewing operations;  menu price increases and their effect, if any, on revenue and results of operations;  projected revenues, operating costs, including commodities, labor and other expenses;  Any inability to open new restaurants on schedule in accordance with our targeted capacity growt\n\nBill Title: A bill to prohibit certain entities from using facial recognition technology to identify or track an end user without obtaining the affirmative consent of the end user, and for other purposes.\nBill Summary: Commercial Facial Recognition Privacy Act of 2019 This bill prohibits entities from collecting, processing, storing, or controlling facial recognition data unless such entities (1) provide documentation that explains the capabilities and limitations of facial-recognition technology, and (2) obtain explicit affirmative consent from end users to use such technology after providing notice about the reasonably foreseeable uses of the collected facial-recognition data. Facial-recognition data include\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: We shall have no obligation to enforce similar covenants against any other System franchisee.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement contains the entire understanding between the parties hereto and supersedes all prior and contemporaneous agreements and understandings, whether written or oral, relating to the subject matter hereof.\n\nQuestion: Does the clause waive damages?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Any disputes arising out of or relating to this Agreement, including to its execution, performance or enforcement, shall be governed by, and construed in accordance with, the Laws of the State of New York, regardless of the Laws that might otherwise govern under applicable principles of conflicts of Laws thereof.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: AIRSOPURE grants to You, and You accept from AIRSOPURE, the right and license to operate an AIRSOPURE Center (or the \"Franchise\") for the sale or lease of AIRSOPURE's exclusive line of Products or at a location in the Exclusive Territory to be approved in writing by AIRSOPURE and listed in attached Exhibit A (the \"Exclusive Territory and Center Location\"), to purchase Products from AIRSOPURE or its affiliates for resale at the Center to customers in the Exclusive Territory, and to use the Licensed Marks only in connection with the operation of the Franchise in accordance with the terms and conditions of this Agreement.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Air Transport Services Group, Inc.\nCompany Description: leases aircraft and provides airline operations, ground services, aircraft modification and maintenance services, and other support services to the air transportation and logistics industries. Through the Company's subsidiaries, we offer a range of complementary services to delivery businesses, freight forwarders, airlines and government customers. We offer standalone services along with bundled, customized solutions, scalable to our customers' needs. : We lease aircraft through the Company's le\n\nBill Title: A bill to establish a new organization to manage nuclear waste, provide a consensual process for siting nuclear waste facilities, ensure adequate funding for managing nuclear waste, and for other purposes.\nBill Summary: Nuclear Waste Administration Act of 2019\n\nThis bill addresses nuclear waste management.\n\nAmong other things, this bill\n\n establishes the Nuclear Waste Administration (NWA) to provide for the permanent disposal of nuclear waste, including the siting, construction, and operation of additional repositories, a test and evaluation facility, and additional storage facilities; transfers to the NWA specified functions of the Department of Energy, including those related to the construction and operation\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement will be governed by and interpreted in accordance with the local laws of the State of Washington, U.S.A., without regard to its conflicts of law provisions and not including the provisions of the 1980 U.N. Convention in Contracts for the International Sale of Goods.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Acorda Therapeutics, Inc.\nCompany Description: We are a biopharmaceutical company focused on developing therapies that restore function and improve the lives of people with neurological disorders. We are preparing for our launch of commercial sales of Inbrija (levodopa inhalation powder), which is approved for intermittent treatment of OFF episodes, also known as OFF periods, in people with Parkinson's disease treated with carbidopa/levodopa. Inbrija is an on-demand treatment that utilizes our innovative ARCUS pulmonary delivery system, a te\n\nBill Title: To rebuild and modernize the Nation's infrastructure to expand access to broadband and Next Generation 9-1-1, rehabilitate drinking water infrastructure, modernize the electric grid and energy supply infrastructure, redevelop brownfields, strengthen health care infrastructure, create jobs, and protect public health and the environment, and for other purposes.\nBill Summary: Leading Infrastructure for Tomorrow's America Act\n\nThis bill reauthorizes a variety of programs and creates new programs for infrastructure development, including communication, drinking water, energy, or health care infrastructure.\n\nThe bill provides support for communication infrastructure, such as funding to expand broadband internet access, or implement next generation 9-1-1 systems.\n\nIn addition, the bill reauthorizes the Drinking Water State Revolving Fund through FY2024 and provides suppo\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement is a contract under the laws of the State of Florida and for all purposes shall be governed by and construed in accordance with the substantive laws of the State of Florida, without regard to its principles of conflicts of laws provisions.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Excite will negotiate exclusively with Sponsor for the next [****] in good faith effort to negotiate and execute a written sponsorship renewal agreement.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Qorvo, Inc.\nCompany Description: (\"TriQuint\") entered into an Agreement and Plan of Merger and Reorganization as subsequently amended on July 15, 2014 (the \"Merger Agreement\"), providing for the combination of RFMD and TriQuint in a merger of equals (the \"Business Combination\") under a new holding company named Company Overview Qorvo\u00ae is a product and technology leader at the forefront of the growing global demand for always-on broadband connectivity. We combine a broad portfolio of radio frequency (\"RF\") solutions, highly diff\n\nBill Title: To provide for the preservation of America's outdoor heritage and enhance recreation opportunities on Federal land, and for other purposes.\nBill Summary: Authorizing Critical Conservation and Enabling Sportsmen and Sportswomen Act or the ACCESS Act\n\nThis bill reauthorizes, authorizes, and establishes entities and activities for the conservation of fish and wildlife and opportunities for hunting and recreational shooting.\n\n The bill\n\n authorizes the U.S. Geological Survey to conduct critical monitoring, scientific assessments, and research in support of the binational fisheries within the Great Lakes Basin between the United States and Canada, fac\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Monster Beverage Corp.\nCompany Description: The Company\u0092s subsidiaries primarily develop and market energy drinks.  We develop, market, sell and distribute energy drink beverages and concentrates for energy drink beverages, primarily under the following brand names: \u00b7 Our Monster Energy\u00ae brand energy drinks, which represented 91.7%, 90.1% and 90.1% of our net sales for the years ended December 31, 2018, 2017 and 2016, respectively, primarily include the following energy drinks 1 : \u00b7 Monster Energy\u00ae  \u00b7 Monster Rehab\u00ae Tea + Orangeade + Ener\n\nBill Title: To amend the Food and Nutrition Act of 2008 to provide greater access to the supplemental nutrition assistance program by reducing duplicative and burdensome administrative requirements, authorize the Secretary of Agriculture to award grants to certain community-based nonprofit feeding and anti-hunger groups for the purpose of establishing and implementing a Beyond the Soup Kitchen Pilot Program for certain socially and economically disadvantaged populations, and for other purposes.\nBill Summary: Anti-hunger Empowerment Act of 2019\n\nThis bill reduces administrative requirements for the Supplemental Nutrition Assistance Program (SNAP, formerly known as the food stamp program), authorizes funding to increase access to SNAP offices, and authorizes grants for community-based nonprofits to expand anti-hunger activities.\n\nThe bill repeals existing provisions regarding administrative costs and authorizes the Department of Agriculture (USDA) to pay 75% of the administrative costs for state agenc\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement is to be governed by and construed in accordance with the laws of the State of New York, United States, notwithstanding any conflict of law provisions to the contrary.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by, construed and interpreted in accordance with the laws of the State of New York, without regard to principles of conflicts of law.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: The validity, construction and performance of this Agreement shall be governed by the laws of the State of New York.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: If Shipper wishes a shipment to be partially loaded at more than one place of loading and/or partially, discharged at more than one place of unloading, and if such places of loading are all included within the corporate limits of a single municipality, or if such places of unloading are all included within the corporate limits of a single municipality, a charge of $75.00 per stop will be made for each pick-up and/or delivery, exclusive of the original pick-up and the final delivery.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: The Term of this Agreement shall be extended for subsequent one year periods upon the mutual agreement of the parties, which agreement shall be set forth in writing (in which event a party that desires to so extend the Term of this Agreement shall notify the other party at least 120 days prior to the termination of this Agreement).\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement may be terminated by either party for cause if the other party breaches any material term or condition of this Agreement and fails to cure such breach within thirty (30) days after receipt of written notice thereof. In the event of termination for cause, the terminating party shall have no further obligation to make payments or perform any other obligations under this Agreement.\n\nQuestion: Is this a termination clause?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by Singapore law, without regard to its conflict of laws principles.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: The parties may agree to waive confidentiality with respect to the terms and provisions of this Agreement\n\nQuestion: Does the clause waive confidentiality?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Integrity will hold exclusive worldwide rights to promote and sell the product to/through the following distribution channels: Christian retail (CBA or Christian Booksellers Association markets), direct mail (including continuity sales, church sales, digital and e-commerce sales.)\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: If the BSP gives such a notice of termination, then: (a) if the change of control: (i) results in a competitor of the BSP controlling Datec or (ii) is reasonably likely in the BSP's opinion, to have a detrimental effect on Datec's ability to provide the Services in accordance with the agreement, then the BSP will pay Datec according to Section 14 - \"Termination\" of this agreement and the Termination Table in Schedule C.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: SERVICERS may terminate this Agreement prior to its expiration for cause upon prior written notice to ISO as follows:<omitted>(g) Upon an assignment of this Agreement by ISO without SERVICERS' prior written consent;\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Zynga shall permit such records to be examined by authorized representatives of WPT, including such independent auditors as WPT may designate, during usual business hours, with advance notice, to verify to the extent necessary the Royalties paid hereunder, and WPT and its representatives shall use reasonable efforts to minimize disruptions to Zynga's business.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Notwithstanding anything else in this Agreement, in the event of termination under this Paragraph 12.04 ExxonMobil may terminate any licenses granted to FCE under this Agreement that would otherwise survive termination, taking into account the circumstances surrounding the Change in Control.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Legg Mason, Inc.\nCompany Description: Legg Mason, Inc. is a publicly owned asset management holding company. Through its subsidiaries, the firm provides investment management and related services to company-sponsored mutual funds and other investment vehicles including pension funds, foundations, endowments, sovereign wealth funds, insurance companies, private banks, family offices, individuals, as well as to global, institutional, and retail clients. It launches and manages equity, fixed income, and multi-asset customized portfolio\n\nBill Title: To require the President to develop a national strategy to combat the financial networks of transnational organized criminals, and for other purposes.\nBill Summary: Criminal Organizations' Narcotics, Finances, Resources, Operations, and Networks Targeting Act or the CONFRONT Act\n\nThis bill directs the Department of the Treasury, in consultation with various U.S. agencies and departments, to develop a national strategy to combat the financial networks of transnational organized criminals.\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by the law of California, U.S.A. and the arbitrators shall apply California law to the merits of any dispute or claim, without reference to conflict of law principles.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: THIS REMARKETING AGREEMENT AND THE PRICING AGREEMENT SHALL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK, WITHOUT REGARD TO PRINCIPLES OF CONFLICTS OF LAW TO THE EXTENT THAT SUCH PRINCIPLES WOULD REQUIRE OR PERMIT THE APPLICATION OF LAWS OF ANOTHER JURISDICTION.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: In the event that following the delay, Contractor is in compliance with the Due Dates for two immediately consecutive Quarters and there is no delay whatsoever, Contractor will be reimbursed by NICE for liquidated damages already paid for delay in the previous Quarter (before the said 2 Quarters), if paid, without derogating from the previous delay being regarded as a breach hereunder.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Acorda Therapeutics, Inc.\nCompany Description: We are a biopharmaceutical company focused on developing therapies that restore function and improve the lives of people with neurological disorders. We are preparing for our launch of commercial sales of Inbrija (levodopa inhalation powder), which is approved for intermittent treatment of OFF episodes, also known as OFF periods, in people with Parkinson's disease treated with carbidopa/levodopa. Inbrija is an on-demand treatment that utilizes our innovative ARCUS pulmonary delivery system, a te\n\nBill Title: To provide better care and outcomes for Americans living with Alzheimer's disease and related dementias and their caregivers while accelerating progress toward prevention strategies, disease modifying treatments, and, ultimately, a cure.\nBill Summary: Concentrating on High-value Alzheimer's Needs to Get to an End Act of 2019 or the CHANGE Act of 2019 This bill modifies the requirements under Medicare for diagnosing and treating Alzheimer's disease and other cognitive impairments in older adults. Specifically, the bill expands the cognitive impairment detection benefit during annual wellness visits to require the use of validated detection tools and documentation of the results in the patient's medical record. Further, when a cognitive impairm\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement and all questions regarding its existence, validity, interpretation, breach or performance and any dispute or claim arising out of or in connection with it (whether contractual or non-contractual in nature such as claims in tort, from breach of statute or regulation or otherwise) shall be governed by, and construed and enforced in accordance with, the laws of the State of New York, United States, without reference to its conflicts of law principles to the extent those principles would require applying another jurisdiction's laws.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: If Party A discovers in its spot checks conducted from time to time that any game, software, business, works, content or service provided by Party B is not in compliance with laws, regulations, industry rules, Party A's management measures or contractual agreement, Party B shall pay Party A additional amount of performance bond at RMB5,000 per violation, or RMB10,000 per business, to be payable to by Party B within 10 working days after the results of copyright spot checks are posted.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Sky West, Inc.\nCompany Description: On January 22, 2019, we completed the sale of ExpressJet. Inc. (\"Alaska\") (each, a \"major airline partner\") and any potential impact of their financial condition on our operations; fluctuations in flight schedules, which are determined by the major airline partners for whom SkyWest conducts flight operations; variations in market and economic conditions; significant aircraft lease and debt commitments; realization of manufacturer residual value guarantees on applicable SkyWest aircraft; residual\n\nBill Title: To provide the legal framework and income tax treatment necessary for the growth of innovative private financing options, and for other purposes.\nBill Summary: Kids to College Act\n\nThis bill provides for income-share agreements whereby a student agrees to pay a percentage of future income, for a specified period of time, in exchange for funds to pay for educational expenses.\n\nThe bill places caps on the percentage of a student's future income that may go towards repayment, provides income minimums under which the required payment is zero, and establishes limitations on the length of these agreements.\n\nThe bill provides for the treatment of these agreem\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: The Est\u00e9e Lauder Companies, Inc.\nCompany Description: The Est\u00e9e Lauder Companies Inc., founded in 1946 by Est\u00e9e and Joseph Lauder, is one of the world\u0092s leading manufacturers and marketers of quality skin care, makeup, fragrance and hair care products. Our products are sold in over 150 countries and territories under a number of well-known brand names including: Est\u00e9e Lauder, Clinique, Origins, We are also the global licensee for fragrances and/or cosmetics sold under various designer brand names. Each brand is distinctly positioned within the mark\n\nBill Title: To establish a National Full Employment Trust Fund to create employment opportunities for the unemployed, and for other purposes.\nBill Summary: Humphrey-Hawkins 21st Century Full Employment and Training Act of 2019 or the Jobs for All Act\n\nThis bill creates the National Full Employment Trust Fund to fund employment opportunity grants for the purpose of achieving full employment. The grant program is to be administered by the Department of Labor and funded by a tax on securities transactions and loans from the Federal Reserve System. Labor shall make grants to public and nonprofit entities to create employment opportunities and free-stan\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Except to the extent governed by the U.S. Trademark Act of 1946 (Lanham Act, 15 U.S.C. \"1051 et seq.), this Agreement, the other agreements referred herein, and the offer and the sale of the franchise shall be governed in all respects and aspects by the laws of the Commonwealth of Pennsylvania and expressly excluding the laws pertaining to the choice of law and conflict of laws.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: AeroVironment, Inc.\nCompany Description: each party's compliance with its covenants and agreements contained in the Purchase Agreement (subject to customary materiality qualifiers), (iii) the execution by the parties of certain ancillary agreements and (iv) other customary closing conditions. As of April 30, 2018, we determined that the EES Business met the criterion for classification as an asset held for sale and represents a strategic shift in in our operations. We design, develop, produce, support and operate a technologically\u2011adva\n\nBill Title: To prevent a nuclear arms race resulting from weakened international restrictions on the proliferation of intermediate- and short-range missiles, and for other purposes.\nBill Summary: Prevention of Arms Race Act of 2019\n\nThis bill restricts the appropriation of funds for the procurement, flight testing, or deployment of missiles banned by the Treaty between the United States of America and the Union of Soviet Socialist Republics on the Elimination of Their Intermediate-Range and Shorter-Range Missiles (INF Treaty). Before such funds may be appropriated, the Department of Defense shall submit a report to Congress that includes\u00a0(1) a memorandum of understanding from a North Atl\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement will be governed in all respects by the laws of the State of Delaware, including its conflict with law provisions.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Throughout the Term and for a period of six (6) months after the expiration or termination of this Agreement, neither Calm nor any of its affiliates shall, directly or indirectly, sell, offer for sale, market or promote any digital meditation or digital sleep products in any retail location located in an airport other than in collaboration with XSPA, without the express prior written consent of XSPA.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: THIS AGREEMENT SHALL BE GOVERNED BY AND INTERPRETED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK WITHOUT REGARD TO CONFLICTS OF LAW PRINCIPLES (OTHER THAN SECTION 5-1401 OF THE NEW YORK GENERAL OBLIGATIONS LAW).\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the law of the State of New York without giving effect to the principles of conflicts of law thereof.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: At a minimum, such policies must include the following: (a) commercial general liability insurance, completed-operations and independent-contractors coverage in the amount of $1,000,000, per person/per occurrence for bodily injury and property damage combined with a general aggregate of $3,000,000.<omitted>(b) workers'-compensation coverage in the amount of at least $100,000/$500,000/$100,000, unemployment insurance and employer's liability insurance, as well as such other insurance as may be required by statute or rule of the state in which the Franchised Business is located; (c) fire, lightning, vandalism, theft, malicious mischief, flood (if in a special flood-hazard area), sprinkler damage, and the perils described in ex-tended-coverage insurance with primary and excess limits of not less than the full-replacement value of the supplies, furniture, fixtures, equipment, machinery, inventory, and plate glass having a deductible of not more than $1,000 and naming us as a loss payee; (d) automobile liability insurance-including coverage of vehicles not owned by you, but used by employees in connection with the Franchised Business, with a combination of primary and excess limits of not less than $1,000,000; (e) commercial blanket bond in the amount of $100,000; and (f) such other insurance, in such amounts, as we reasonably require for our and your protection.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Altra Industrial Motion Corp.\nCompany Description: Our company consists of two business segments: Power Transmission Technologies (\"PTT\") and Automation & Specialty (\"A & S\").  Couplings are the interfaces which enable power to be transmitted from one shaft to another. Our various coupling products include gear couplings, high performance diaphragm and disc couplings, elastomeric couplings, miniature and precision couplings, as well as universal joints, mill spindles 7 and shaft locking devices. These products are used in conveyor, energy, marin\n\nBill Title: To protect elections for public office by providing financial support and enhanced security for the infrastructure used to carry out such elections, and for other purposes.\nBill Summary: Election Security Act of 2019\n\nThis bill addresses election security through grant programs and requirements for voting systems and paper ballots.\n\nThe bill establishes requirements for voting systems, including that systems (1) use individual, durable, voter-verified paper ballots; (2) make a voter's marked ballot available for inspection and verification by the voter before the vote is cast; (3) ensure that individuals with disabilities are given an equivalent opportunity to vote, including wi\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: CERES and IGER shall have an undivided interest in JOINT INTELLECTUAL PROPERTY. Consequently, any and all patent applications or plant variety rights applications that cover JOINT INTELLECTUAL PROPERTY shall be assigned jointly to CERES and IGER as soon as practicable.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement does not apply to information that: iii. was received by Recipient from a third party and Recipient was not aware that the third party had a duty of confidentiality to Discloser in respect of the information; \n\nQuestion: Does this clause satisfy the legal condition described in the task 'contract_nli_confidentiality_of_agreement'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "contract_nli_confidentiality_of_agreement"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to any choice of law or conflict of law provisions.\n\nQuestion: Does the clause discuss CIPA policy?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: The execution, validation, interpretation, performance, modification and termination of this Agreement and the settlement of disputes under this Agreement shall be governed by the Laws of China.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: The Company shall implement and maintain reasonable security measures to protect PII from unauthorized access, use, or disclosure. In the event of a data breach involving PII, the Company shall conduct a thorough investigation to determine the cause of the breach and to identify any vulnerabilities in its security measures. The Company shall take appropriate corrective action to address any identified vulnerabilities.\n\nQuestion: Does the clause discuss PII data breaches?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: ACI Worldwide, Inc.\nCompany Description: We develop, market, install, and support a broad line of software products and solutions primarily focused on facilitating real-time electronic payments. Our payment capabilities, technologies, and solutions are marketed under the brand name Universal Payments, or \u0093UP,\u0094 which describes the breadth and depth of ACI\u0092s product offerings. UP defines ACI\u0092s enterprise or \u0093universal\u0094 payments capabilities targeting any channel, any network, and any payment type. ACI UP solutions empower customers to re\n\nBill Title: A bill to implement the recommendations of the U.S.-China Economic and Security Review Commission, and for other purposes.\nBill Summary: U.S.-China Economic and Security Review Act of 2019\n\nThis bill calls for various reports to Congress on China-related topics and revises labeling requirements under the Foreign Agents Registration Act of 1938.\n\nVarious agencies shall report on\n\n whether the United States should file a complaint with the World Trade Organization against China and on China's trade-distorting practices; efforts to prosecute Chinese Communist Party (CCP) affiliates who threaten or coerce U.S. residents; Chinese base\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to any choice of law or conflict of law provisions.\n\nQuestion: Is this a Force Majeure clause?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Except as may be required by applicable law, without the prior written consent of the respective Disclosing Party, the Receiving Party shall not:  (b) disclose to any person the fact that Confidential Information and/or CEII/CII have been made available to it;  (c) confirm that any investigations, discussions or negotiations are taking place; or  (d) disclose any of the terms or conditions with respect to same.  \n\nQuestion: Does this clause satisfy the legal condition described in the task 'contract_nli_confidentiality_of_agreement'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_nli_confidentiality_of_agreement"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: ADTRAN, Inc.\nCompany Description: BUSINESS Overview ADTRAN is a leading global provider of networking and communications equipment, serving a diverse domestic and international customer base in 68 countries that includes Tier 1, 2 and 3 service providers, cable/MSOs and distributed enterprises. Our innovative solutions and services enable voice, data, video and internet communications across a variety of network infrastructures and are currently in use by millions of users worldwide. Our success depends upon our ability to incre\n\nBill Title: Making appropriations for the Departments of Labor, Health and Human Services, and Education, and related agencies for the fiscal year ending September 30, 2020, and for other purposes.\nBill Summary: Labor, Health and Human Services, Education, Defense, State, Foreign Operations, and Energy and Water Development Appropriations Act, 2020\n\nThis bill provides FY2020 appropriations for several federal departments and agencies. It includes 4 of the 12 regular FY2020 appropriations bills:\n\n the Departments of Labor, Health and Human Services, and Education, and Related Agencies Appropriations Act, 2020; the Department of Defense Appropriations Act, 2020; the Department of State, Foreign Operations\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Allegiance Bancshares, Inc. (Texas)\nCompany Description: Allegiance Bancshares, Inc. is a Texas corporation and registered bank holding company headquartered in Houston, Texas. Through our wholly-owned subsidiary, Allegiance Bank, we provide a diversified range of commercial banking services primarily to small to medium-sized businesses within the Houston region, professionals and individual customers. Our super-community banking strategy, which is described in more detail below, is designed to foster strong customer relationships while benefitting fr\n\nBill Title: To impose sanctions with respect to foreign traffickers of illicit opioids, and for other purposes.\nBill Summary: Fentanyl Sanctions Act \n\nThis bill establishes programs to address illicit opioid trafficking and imposes sanctions on foreign individuals and entities involved in such activities.\n\nThe President shall impose sanctions on foreign individuals and entities identified as opioid traffickers or those that own, control, or supply opioid precursors. The sanctions include bans on (1) receiving loans, (2) foreign exchange transactions, (3) property transactions, and (4) certain investments that fall unde\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement is governed by the laws of Victoria, Australia and the parties submit to the jurisdiction of the courts of Victoria, Australia\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Brown-Forman Corp.\nCompany Description: We primarily manufacture, bottle, import, export, market, and sell a wide variety of alcoholic beverages under recognized brands. We are the largest American-owned spirits and wine company with global reach. Beginning in 1870 with Old Forester Kentucky Straight Bourbon Whisky \u2013 our founding brand \u2013 and spanning the generations since, we have built a portfolio of more than 40 spirit, ready-to-drink (RTD) cocktail, and wine brands that includes some of the best-known and most-loved trademarks in o\n\nBill Title: To authorize the President to take certain actions relating to reciprocal trade, and for other purposes.\nBill Summary: United States Reciprocal Trade Act \n\nThis bill allows the President, in certain circumstances, to (1) negotiate with a foreign country for tariff reductions on exported U.S. goods, or (2) impose additional duties on imported goods. Specifically, the President may take these actions if it is determined that the country (1) when importing a good from the United States, applies a higher rate of duty on that good than the rate imposed by the United States when imported from that country; or (2) simi\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Allegiant Travel Co.\nCompany Description: Forward-looking statements include our statements regarding future expense, capacity growth, expected capital expenditures, number of contracted aircraft to be placed in service in the future, future expansion of our golf management and family entertainment center businesses, the development and financing of our Sunseeker Resort, as well as other information concerning future results of operations, business strategies, financing plans, competitive position, industry environment, potential growth\n\nBill Title: To prohibit the Secretary of Energy from taking any action relating to the licensing, planning, development, or construction of a nuclear waste repository until the Director of the Office of Management and Budget submits to Congress a study on the economic viability and job-creating benefits of alternative uses of the Yucca Mountain site, and for other purposes.\nBill Summary: Jobs, Not Waste Act of 2019\n\nThis bill prohibits the Department of Energy from licensing, planning, developing, or constructing a nuclear waste repository at Yucca Mountain in Nevada until the Office of Management and Budget conducts a study on the economic viability of alternative uses of the site and Congress holds a hearing on the findings. (A nuclear waste repository is a site used for storing high-level radioactive waste and spent nuclear fuel.)\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: For purposes of this Agreement, the term \u201cEvaluation Material\u201d shall mean any and all information provided to Investor by or on behalf of the Company in connection with the Transaction whether in writing, orally, visually, electronically or in machine readable form, through demonstration or in any other manner, and shall include, without limitation, any information regarding or relating to the Company\u2019s operations, business opportunities, costs, finances, personnel, marketing and promotion plans, financial statements, financial information and business practices or policies, and any other business information of the Company or the terms or existence of this Agreement, the Company\u2019s consideration of a possible Transaction or any discussions between the parties with respect thereto, transmitted by or on behalf of the Company to Investor in connection with the Transaction, whether prior to or after the execution and delivery of this Agreement and whether or not such information is marked \u201cconfidential\u201d.  Each of the Company and Investor acknowledge and agree that it will not, and it will cause its respective employees, representatives, affiliates and agents not to, publicly disclose, confirm or acknowledge the existence, or terms and conditions, of this Agreement, or the fact that the Company may be considering a possible Transaction with Investor, other than in a press release approved by each party hereto or as otherwise specifically agreed in writing by the parties hereto, except to the extent the Company believes in good faith, after consultation with counsel, it is required by any law, rule or listing requirement to make such disclosure, provided that the Company shall not identify the Investor or any of its affiliates by name without the Investor\u2019s consent. \n\nQuestion: Does this clause satisfy the legal condition described in the task 'contract_nli_confidentiality_of_agreement'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_nli_confidentiality_of_agreement"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Unless earlier terminated in accordance with this paragraph 7, this Agreement shall continue indefinitely.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: If a party is unable to perform its obligations under this Agreement due to a force majeure event, that party shall promptly notify the other party and use reasonable efforts to mitigate the effects of the force majeure event. If a force majeure event continues for more than thirty (30) days, either party may terminate this Agreement upon written notice to the other party.\n\nQuestion: Is this a Force Majeure clause?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement and all related business transactions will be governed by the laws of the Commonwealth of Massachusetts (without reference to principles of conflicts or choice of law which would cause the application of the internal laws of any other jurisdiction).\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the laws of New York, without giving effect to the principles of conflict of laws.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without application of conflict of laws principles.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: The Company hereby grants to HDI a non-exclusive, limited, non-transferable license to use the Company's \"Deerskin\" trademarks, service marks, and logos (collectively, \"Marks\") solely for the purpose of carrying out its obligations under this Agreement.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Neither party shall assign their respective rights under this Agreement without the prior written consent of the other party.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: The scope of AT&T Audits shall also include: (i) practices and procedures used in performing the Services; (ii) systems, communications and information technology used in performing the Services; (iii) general controls and security practices and procedures; (iv) supporting information and calculations regarding invoices and compliance with service requirements; (v) quality initiatives and quality assurance; and (vi) compliance with the terms of this Agreement.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Subject to the provisions of this Agreement, Bioeq hereby grants to Licensee an exclusive (even as to Bioeq), milestone- and royalty-bearing, non-transferable license (including the right to grant sublicenses only to the extent permitted by Section 2.1.2) under the Licensed Technology (including the Licensed Patents) to use, sell, have sold, import, have imported or otherwise Commercialize the Licensed Products in the Field in the Territory.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Aerie Pharmaceuticals, Inc.\nCompany Description: We are an ophthalmic pharmaceutical company focused on the discovery, development and commercialization of first-in-class therapies for the treatment of patients with open-angle glaucoma, retinal diseases and other diseases of the eye. Our strategy is to successfully commercialize our U.S. Food and Drug Administration (\"FDA\") approved product, Rhopressa\u00ae (netarsudil ophthalmic solution) 0.02% (\"Rhopressa \u00ae Rocklatan TM has a Prescription Drug User Fee Act (\"PDUFA\") goal date of March 14, 2019. T\n\nBill Title: A bill to provide humanitarian relief to the Venezuelan people and Venezuelan migrants, to advance a constitutional and democratic solution to Venezuela's political crisis, to address Venezuela's economic reconstruction, to combat public corruption, narcotics trafficking, and money laundering, and for other purposes.\nBill Summary: Venezuela Emergency Relief, Democracy Assistance, and Development Act of 2019 or the VERDAD Act of 2019\n\nThis bill directs the President to take various actions to address the political situation in Venezuela. (The United States does not recognize Nicolas Maduro as Venezuela's President due to reports of widespread fraud during his election, recognizing instead National Assembly President Juan Guaido.)\n\nThe Department of State shall provide humanitarian aid to Venezuela and to Venezuelans in nei\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Public Storage\nCompany Description: We acquire, develop, own and operate self-storage facilities , which offer storage spaces for lease on a month-to-month basis, for personal and business use. We are the largest owner and operator of self-storage facilities in the U.S. We have direct and indirect equity interests in 2,429 self-storage facilities that we consolidate (an aggregate of 162 million net rentable square feet of space) located in 38 states within the U.S. operating under the \"Public Storage\" brand name.  Ancillary Operat\n\nBill Title: To amend the Internal Revenue Code of 1986 to provide for Move America bonds and Move America credits.\nBill Summary: Move America Act of 2019\n\nThis bill allows tax-exempt Move America bonds and Move America tax credits to be used for certain infrastructure projects.\n\nA Move America bond is treated as a tax-exempt private facility bond with certain exceptions. At least 95% of the net proceeds from the issuance of the bond must be used for infrastructure projects, including\n\n airports; docks and wharves; mass commuting facilities; facilities for the furnishing of water; sewage facilities; railroads; certain surf\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: MSCI agrees that neither MS nor its affiliates or subsidiaries (other than MSCI) (collectively, the \"MS Provider Group\") and the respective directors, officers, agents, and employees of the MS Provider Group shall have any liability, whether direct or indirect, in contract or tort or otherwise, to MSCI for or in connection with this Agreement or the transactions contemplated hereby or any actions or inactions by or on behalf of the MS Provider Group in connection with this Agreement and such transactions.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the laws of the Commonwealth of Pennsylvania.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Alarm.com Holdings, Inc.\nCompany Description: BUSINESS Overview Alarm.com is the leading platform for the intelligently connected property. We offer a comprehensive suite of cloud-based solutions for smart residential and commercial properties, including interactive security, video monitoring, intelligent automation, energy management and wellness solutions. Millions of property owners depend on our technology to intelligently secure, monitor and manage their residential and commercial properties. In the last year alone, our platforms proce\n\nBill Title: A bill to establish and strengthen projects that defray the cost of related instruction associated with pre-apprenticeship and apprenticeship programs, and for other purposes.\nBill Summary: American Apprenticeship Act\n\nThis bill directs the Department of Labor to make grants to assist states in carrying out projects that defray the cost of instruction associated with pre-apprenticeship and apprenticeship programs.\n\nLabor shall (1) establish performance measures and an evaluation system for such grant program; and (2) identify in-demand occupations that lack the use of apprenticeships, analyze the use of the apprenticeship model in those occupations, and report on such analysis to s\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by, and construed in accordance with, the Laws of the State of New York, applicable to contracts executed in and to be performed entirely within that<omitted>state.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: PB will notify SFJ in writing promptly (and in any event within [***]) following the entering into of a definitive agreement with respect to a Change of Control of PB.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Alder Biopharmaceuticals, Inc.\nCompany Description: We are a clinical-stage biopharmaceutical company that discovers, develops and seeks to commercialize therapeutic antibodies with the potential to meaningfully transform the treatment paradigm in migraine. All of our product candidates were discovered and developed by Alder scientists using our proprietary antibody technology platform coupled with a deliberate approach to design and select candidates with properties that we believe optimize the therapeutic potential for patients and commercial c\n\nBill Title: To significantly lower prescription drug prices for patients in the United States by ending government-granted monopolies for manufacturers who charge drug prices that are higher than the median prices at which the drugs are available in other countries.\nBill Summary: Prescription Drug Price Relief Act of 2019\n\nThis bill establishes a series of oversight and disclosure requirements relating to the prices of brand-name drugs. Specifically, the bill requires the Department of Health and Human Services (HHS) to review at least annually all brand-name drugs for excessive pricing; HHS must also review prices upon petition. If any such drugs are found to be excessively priced, HHS must (1) void any government-granted exclusivity; (2) issue open, nonexclusive licens\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Allegheny Technologies, Inc.\nCompany Description: Our Business ATI's strategic vision is to be an aligned and integrated specialty materials and components company. Our strategies target the products and global growth markets that require and value ATI's technical and manufacturing capabilities. Our largest markets are aerospace & defense, representing approximately 50% of total sales, led by products for jet engines. Additionally, we have a strong presence in the oil & gas, medical, electrical energy and automotive markets. ATI is a market lea\n\nBill Title: A bill to encourage States to require the installation of residential carbon monoxide detectors in homes, and for other purposes.\nBill Summary: Nicholas and Zachary Burt Memorial Carbon Monoxide Poisoning Prevention Act of 2019 This bill directs the Consumer Product Safety Commission to award grants to states and tribal organizations to install carbon monoxide alarms in (1) the homes of low-income families and older adults, (2) facilities that commonly serve children or older adults, and (3) student-housing units at public universities. Such carbon monoxide alarms must be compliant with the specified standard of the National Fire Protec\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: ACADIA Pharmaceuticals, Inc.\nCompany Description: We are a biopharmaceutical company focused on the development and commercialization of innovative medicines to address unmet medical needs in central nervous system, or CNS, disorders. We have a portfolio of product opportunities led by our novel drug, NUPLAZID (pimavanserin), which was approved by the U.S. Food and Drug Administration, or FDA, on April 29, 2016 for the treatment of hallucinations and delusions associated with Parkinson's disease psychosis, or PD Psychosis, and is the only drug \n\nBill Title: A bill to amend title XVIII of the Social Security Act to require the Secretary of Health and Human Services to negotiate prices of prescription drugs furnished under part D of the Medicare program.\nBill Summary: Medicare Negotiation and Competitive Licensing Act of 2019\n\nThis bill requires the Centers for Medicare & Medicaid Services (CMS) to negotiate with pharmaceutical companies regarding prices for drugs covered under the Medicare prescription drug benefit. (Current law prohibits the CMS from doing so.)\n\nThe CMS must take certain factors into account during negotiations, including the clinical- and cost-effectiveness of the drug, the financial burden on patients, and unmet patient needs. If the CMS \n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the laws of the State of New York without regard to principles of conflicts of law.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Foot Locker, Inc.\nCompany Description: Business General Foot Locker, Inc., incorporated under the laws of the State of New York in 1989, is a leading global retailer of athletically inspired shoes and apparel . A s of February 3, 2018 , the Company operat ed 3,310 primarily mall-based stores, as well as stores in high-traffic urban retail areas and high streets, in the United States, Canada, Europe, Australia, and New Zealand. \" Information regarding sales, operating results, and identifiable assets of the Company by business segment\n\nBill Title: A bill to amend the Surface Mining Control and Reclamation Act of 1977 to transfer certain funds to the 1974 United Mine Workers of America Pension Plan, and for other purposes.\nBill Summary: American Miners Act of 2019\n\nThis bill transfers certain funds to provide pension and health benefits for retired coal miners who have been affected by issues such as coal company bankruptcies.\n\nThe Department of the Treasury must transfer additional funds to the 1974 United Mine Workers of America (UMWA) Pension Plan to pay pension benefits required under that plan if the annual limit on transfers under the Surface Mining Control and Reclamation Act of 1977 exceeds the amount required to be tra\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: In addition, each Party at its own expense and upon advance notice to the Joint Venture Company may appoint an accountant (which may be either an accountant registered abroad or registered in China), to audit the accounts of the Joint Venture Company on behalf of such Party.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Alexion Pharmaceuticals, Inc.\nCompany Description: Such forward-looking statements are based on current expectations, estimates and projections about our industry, management's beliefs, and certain assumptions made by our management, and may include, but are not limited to, statements regarding:   the potential benefits and commercial potential of UTLOMIRIS\u2122, SOLIRIS\u00ae, STRENSIQ\u00ae and KANUMA\u00ae for approved indications and any expanded uses, sales of our products in various markets worldwide, pricing for our products, level of insurance coverage and\n\nBill Title: A bill to amend title XVIII of the Social Security Act to require manufacturers of certain single-dose vial drugs payable under part B of the Medicare program to provide rebates with respect to amounts of such drugs discarded, and for other purposes.\nBill Summary: Recovering Excessive Funds for Unused and Needless Drugs Act of 2019 or the REFUND Act of 2019\n\nThis bill requires drug manufacturers to issue rebates to the Centers for Medicare & Medicaid Services (CMS) in relation to discarded amounts (i.e., amounts remaining after administration) of single-dose vial drugs that are covered under Medicare. Manufacturers that fail to comply are subject to civil penalties.\n\nThe CMS must determine rebate amounts based on payment claims from providers. (Currently,\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This agreement shall be governed by the Laws of England (English common and statutory Law).\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the laws of the state of Delaware.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Acorda Therapeutics, Inc.\nCompany Description: We are a biopharmaceutical company focused on developing therapies that restore function and improve the lives of people with neurological disorders. We market two U.S. Food and Drug Administration (FDA)-approved therapies, including Ampyra (dalfampridine) Extended Release Tablets, 10mg, a treatment to improve walking in adult patients with multiple sclerosis, or MS, as demonstrated by an increase in walking speed. We have a pipeline of novel neurological therapies addressing a range of disorder\n\nBill Title: To intensify stem cell research showing evidence of substantial clinical benefit to patients, and for other purposes.\nBill Summary: Patients First Act of 2019\n\nThis bill requires the National Institutes of Health (NIH) to support stem cell research. Specifically, the NIH must conduct and support basic and applied research to develop techniques for the isolation, derivation, production, testing, and human clinical use of stem cells that may result in improved understanding of, or treatments for, diseases and other adverse health conditions. However, such techniques must not involve (1) the creation of a human embryo for resea\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to any choice of law or conflict of law provisions.\n\nQuestion: Does the clause discuss personal indemnification?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: To the extent that any such copyrightable work is not a \"work made for hire,\" CONSULTANT hereby assigns and agrees to assign to the Company all right, title and interest, including a copyright, in and to such copyrightable work.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement contains the entire understanding between the parties hereto with respect to the subject matter hereof and supersedes all prior agreements and understandings between them relating thereto.\n\nQuestion: Is this a severability clause?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Akorn, Inc.\nCompany Description: \"us\") is a specialty generic pharmaceutical company that develops, manufactures and markets generic and branded prescription pharmaceuticals, branded as well as private-label over-the-counter consumer health products and animal health pharmaceuticals. We are an industry leader in the development, manufacturing and marketing of specialized generic pharmaceutical products in alternative dosage forms. We focus on difficult-to-manufacture sterile and non-sterile dosage forms including, but not limit\n\nBill Title: To amend title 17, United States Code, to establish an alternative dispute resolution program for copyright small claims, and for other purposes.\nBill Summary: Copyright Alternative in Small-Claims Enforcement Act of 2019 or the CASE Act of 2019\n\nThis bill creates the Copyright Claims Board, a body within the U.S. Copyright Office, to decide copyright disputes. Damages awarded by the board are capped at $30,000.\n\nParticipation in board proceedings is voluntary with an opt-out procedure for defendants, and parties may choose instead to have a dispute heard in court. If the parties agree to have their dispute heard by the board, they shall forego the rig\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Addus HomeCare Corp.\nCompany Description: We are a home care services provider operating in three segments: personal care; hospice; and home health. Our services are principally provided in the home under agreements with federal, state and local government agencies. Our consumers are predominantly \"dual eligible,\" meaning they are eligible to receive both Medicare and Medicaid benefits.  As of December 31, 2018, we provided services to over 39,000 consumers in 24 states through 156 offices. Our payor clients include federal, state and l\n\nBill Title: A bill to amend title XVIII of the Social Security Act to establish a system to notify individuals approaching Medicare eligibility, to simplify and modernize the eligibility enrollment process, and for other purposes.\nBill Summary: Beneficiary Enrollment Notification and Eligibility Simplification Act of 2019 or the BENES Act of 2019\n\nThis bill makes a series of changes to, and requires additional notifications regarding, the Medicare enrollment process.\n\nSpecifically, the bill changes the Medicare general enrollment period to October 15-December 31, and requires coverage to begin on the first day of the month following enrollment. (Currently, the general enrollment period is January 1-March 31, and coverage begins July 1.\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed and enforced in accordance with the laws of the State of Arizona without regard to conflict of law principles, may not be amended except by a writing signed by both parties, and shall supersede any and all prior discussions and writings between the parties concerning the subject matter.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: The Company shall comply with all applicable laws and regulations regarding consumer privacy in the State of California, including but not limited to the California Consumer Privacy Act (CCPA). The Company shall implement reasonable security measures to protect the personal information of California residents from unauthorized access, use, disclosure, or destruction.\n\nQuestion: Does the clause discuss compliance with California consumer privacy law?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_qa"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York without giving effect to the principles of conflicts of law rules.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Except as stated in Sections 5.3, 7.4 and 7.6, this Agreement may not be assigned by the Depositor or the Servicer without the consent of the Owner Trustee, the Indenture Trustee, the Certificateholders and the Noteholders of at least 66-2/3% of the Note Balance of the Controlling Class.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: The term \"Term\" shall mean an initial term of five years, automatically renewable thereafter for successive 5-year terms unless either party provides prior written notice of termination not less than 90 days prior to the end of such five-year term; provided, however, T&B shall have the right to terminate the license after the first year of the Term if LEA does not conduct the Business so as to meet the Cash Sales benchmarks set by the parties for years two through five of the Term, as set forth in Section 3.3, below.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the laws of the State of Texas.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: As used in this letter agreement (this \u201cAgreement\u201d), the term \u201cEvaluation Material\u201d means all information regarding the Company, its affiliates and its and their respective businesses, technology, products, prospects and plans, a Transaction (including the fact that the Company or its affiliates may pursue a Transaction with you and the existence and terms of this Agreement) and other information furnished to you or your Representatives (as defined below) by the Company or any of its Representatives in connection with the Transaction, irrespective of form or medium of communication, whether prepared by the Company, its Representatives or otherwise and whether furnished on or after the date of this Agreement, together with all tangible and intangible embodiments and copies thereof and together with any and all analyses, compilations, summaries, forecasts, studies or other materials prepared by you or your Representatives that contain, are based on or otherwise incorporate, in whole or part, such information.  3. Unless otherwise required by applicable law or legal process or stock exchange rule or regulation, but only after compliance with paragraph 6 below under the heading \u201cCompelled Disclosure,\u201d neither the Company nor its Representatives will, without your prior written consent, disclose to any other person that investigations, discussions or negotiations have taken or may take place concerning a possible Transaction, or any of the terms, conditions or other facts with respect to any such possible Transaction, including, without limitation, the status thereof, the existence and terms of this Agreement and the fact that the Evaluation Material has been made available to you.  4. Unless otherwise required by applicable law or legal process or stock exchange rule or regulation, but only after compliance with paragraph 6 below under the heading \u201cCompelled Disclosure,\u201d neither you nor your Representatives will, without the Company\u2019s prior written consent, disclose to any other person either the fact that the Company or its affiliates may pursue a Transaction with you or anyone else, that investigations, discussions or negotiations have taken or may take place concerning a possible Transaction, or any of the terms, conditions or other facts with respect to any such possible Transaction, including, without limitation, the status thereof, the existence and terms of this Agreement and the fact that the Evaluation Material has been made available to you.  \n\nQuestion: Does this clause satisfy the legal condition described in the task 'contract_nli_confidentiality_of_agreement'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_nli_confidentiality_of_agreement"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: To the extent that certain components of the Software may be downloaded to Customer's or User's computer as a result of accessing the Software as part of the Hosting Services, eGain grants Customers a non-exclusive, non-transferable, limited license, with right to sublicense solely to Users, to use such Software only in connection with the Hosting Services.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Rubicon shall make full and prompt disclosure to ISA of all Works as they are made (whether or not conceived or made jointly with others).\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: 2U, Inc.\nCompany Description: We are a leading provider of education technology for nonprofit colleges and universities. We build, deliver, and support more than 400 digital and in-person educational offerings, including graduate degrees, undergraduate degrees, professional certificates, boot camps, and short courses, across the career curriculum continuum. Our comprehensive platform of tightly integrated technology and services provides the digital infrastructure that universities need to attract, enroll, educate and suppor\n\nBill Title: A bill to amend the Indian Self-Determination and Education Assistance Act to provide further self-governance by Indian Tribes, and for other purposes.\nBill Summary: Practical Reforms and Other Goals To Reinforce the Effectiveness of Self-Governance and Self-Determination for Indian Tribes Act of 2019 or the PROGRESS for Indian Tribes Act\n\nThis bill replaces the Tribal Self-Governance Demonstration Project with the Tribal Self-Governance Program. Under the program, Native American tribes or organizations may receive grants to plan for participation in self-governance and to negotiate the terms of participation.\n\nIn addition, the bill revises the Department o\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: 2.1. Confidential Information means all confidential information relating to the Purpose which the Disclosing Party or any of its Affiliates, discloses or makes available, to the Receiving Party or any of its Affiliates, before, on or after the Effective Date.  This includes: a) the fact that discussions and negotiations are taking place concerning the Purpose and the status of those discussions and negotiations; \n\nQuestion: Does this clause satisfy the legal condition described in the task 'contract_nli_confidentiality_of_agreement'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "contract_nli_confidentiality_of_agreement"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: LHC Group, Inc.\nCompany Description: our participation in the Medicare and Medicaid programs;  the reimbursement levels of Medicare and other third-party payors;  \u2022 the prompt receipt of payments from Medicare and other third-party payors; \u2022  the outcomes of various routine and non-routine governmental reviews, audits and investigations; \u2022  our compliance with environmental, health and safety laws and regulations; \u2022 our compliance with health care laws and regulations; \u2022 our compliance with Securities and Exchange Commission laws a\n\nBill Title: A bill to amend the Public Health Service Act to enhance activities of the National Institutes of Health with respect to research on autism spectrum disorder and enhance programs relating to autism, and for other purposes.\nBill Summary: Autism Collaboration, Accountability, Research, Education, and Support Act of 2019 or the Autism CARES Act of 2019\n\nThis bill reauthorizes through FY2024 and revises several programs and activities relating to autism spectrum disorder (ASD). Among other things, the bill reauthorizes provisions relating to (1) expanded ASD research at the National Institutes of Health; (2) ASD education, early detection, and intervention activities supported by the Health Resources and Services Administration; an\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Aerie Pharmaceuticals, Inc.\nCompany Description: We are an ophthalmic pharmaceutical company focused on the discovery, development and commercialization of first-in-class therapies for the treatment of patients with open-angle glaucoma and other diseases of the eye. Our strategy is to commercialize Rhopressa \u00ae, approved by the FDA on December 18, 2017, in North American markets and advance our product candidate, Roclatan TM, to regulatory approval. We are in the process of hiring a commercial team that will include approximately 100 sales repr\n\nBill Title: A bill to amend title XI of the Social Security Act to require drug manufacturers to publicly justify unnecessary price increases.\nBill Summary: Stopping the Pharmaceutical Industry from Keeping Drugs Expensive (SPIKE) Act of 2019\n\nThis bill requires manufacturers of drugs with specified percentage increases in their wholesale costs to submit to the Centers for Medicare & Medicaid Services (CMS) written justification\u00a0for\u00a0certain increases in drug prices. The CMS shall\u00a0publish each\u00a0submission, together with an\u00a0easily understandable summary, on its website. Certain proprietary information may be excluded from publication, as specified by t\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement will be governed by the law of British Columbia and the parties attorn to the non-exclusive jurisdiction of the courts of British Columbia for the resolution of all disputes arising in connection with this Agreement.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: In exchange for the marketing and selling of the Products provided in Section 3, Vendor hereby agrees:<omitted>4.4. Subject to Section 4.5 of this Agreement, for a period of twenty-four (24) months after the Effective Date, not to develop, manufacture, market, distribute, sell or supply anywhere in the world to any individual or entity a gaming chip-sorting machine for use in a casino; and\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Tetra Tech, Inc.\nCompany Description: Tetra Tech, Inc. is a leading global provider of consulting and engineering services that focuses on water, environment, infrastructure, resource management, energy, and international development. We are a global company that leads with science and is renowned for our expertise in providing water-related solutions for public and private clients. We typically begin at the earliest stage of a project by identifying technical solutions and developing execution plans tailored to our clients' needs a\n\nBill Title: To ensure election security, enhance Americans' access to the ballot box, reduce the influence of big money in politics through transparency, establish accountability and integrity measures for Congress, and strengthen ethics rules for public servants, and for other purposes.\nBill Summary: Nonpartisan Bill For the People Act of 2019\n\nThis bill addresses voter registration, congressional redistricting, election security, political spending, and ethics for the three branches of government.\n\nThe bill provides for the automatic registration of eligible voters.\n\nVoters must present identification to vote.\n\nThe bill requires states to hold open primaries.\n\n\n\nThe bill provides for states to establish independent, nonpartisan redistricting commissions.\n\nThe bill also sets forth provisions\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Duke Realty Corp.\nCompany Description: The General Partner and Partnership collectively specialize in the ownership, management and development of bulk distribution (\"industrial\") real estate.  The General Partner is a self-administered and self-managed REIT, which began operations upon completion of an initial public offering in February 1986.  The Partnership was formed in October 1993, when the General Partner contributed all of its properties and related assets and liabilities, together with the net proceeds from an offering of a\n\nBill Title: Making appropriations for the Department of Transportation, and Housing and Urban Development, and related agencies for the fiscal year ending September 30, 2019, and for other purposes.\nBill Summary:  This bill provides FY2019 appropriations for the Department of Transportation (DOT), the Department of Housing and Urban Development (HUD), and several related agencies. It includes both discretionary and mandatory funding, with most of the DOT budget being mandatory spending from the Highway Trust Fund. It also prohibits the use of funds for certain activities, such as purchasing first class or premium airline travel, and provides compensation for federal employees furloughed as a result of a \n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Prologis, Inc.\nCompany Description: Business Prologis, Inc. is a self-administered and self-managed REIT and is the sole general partner of Prologis, L.P. through which it holds substantially all of its assets. We invest in real estate through wholly owned subsidiaries and other entities through which we co-invest with partners and investors. Prologis, Inc. began operating as a fully integrated real estate company in 1997 and elected to be taxed as a REIT under the Internal Revenue Code of 1986, as amended (\"Internal Revenue Code\"\n\nBill Title: To establish a State public option through Medicaid to provide Americans with the choice of a high-quality, low-cost health insurance plan.\nBill Summary: State Public Option Act\n\nThis bill allows residents who are\u00a0not already eligible for Medicaid\u00a0and not concurrently enrolled in other health insurance coverage to\u00a0buy into\u00a0a state\u00a0Medicaid plan\u00a0beginning January 1, 2020, at the option of the state. State Medicaid programs may set premiums and cost-sharing requirements for such coverage in accordance with specified limitations.\n\nThe bill also (1) provides the enhanced Federal Medical Assistance Percentage (FMAP) to every state that expands Medicai\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: BMC Stock Holdings, Inc.\nCompany Description: BMC Stock Holdings, Inc. is one of the leading providers of diversified building products and services in the U.S. residential construction market. Our objective is to provide best-in-class customer service and value-added products to our customers, which are primarily single- and multi-family home builders and professional remodelers. Our product offerings include lumber and lumber sheet goods and an array of value-added products, including millwork, doors, windows and structural components suc\n\nBill Title: A bill to amend the Controlled Substances Act to reduce the gap between Federal and State marijuana policy, and for other purposes.\nBill Summary: Responsibly Addressing the Marijuana Policy Gap Act of 2019\n\nThis bill removes federal restrictions on, and creates new protections for, marijuana-related conduct and activities that are authorized by state or tribal law (i.e., state-authorized).\n\nAmong other things, the bill does the following:\n\n eliminates regulatory controls and administrative, civil, and criminal penalties under the Controlled Substances Act for state-authorized marijuana-related activities; allows businesses that sell marij\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: ACI Worldwide, Inc.\nCompany Description: We develop, market, install, and support a broad line of software products and solutions primarily focused on facilitating real-time electronic payments. Our payment capabilities, technologies, and solutions are marketed under the brand name Universal Payments, or \u0093UP,\u0094 which describes the breadth and depth of ACI\u0092s product offerings. UP defines ACI\u0092s enterprise or \u0093universal\u0094 payments capabilities targeting any channel, any network, and any payment type. ACI UP solutions empower customers to re\n\nBill Title: To require the Consumer Financial Protection Bureau to meet its statutory purpose, and for other purposes.\nBill Summary: Consumers First Act \n\nThis bill revises provisions related to the administration of the Consumer Financial Protection Bureau (CFPB).\n\n(Sec. 3) The bill amends all statutory references to the \"Bureau of Consumer Financial Protection\" to refer instead to the \"Consumer Financial Protection Bureau.\"\n\n(Sec. 5) Specified units, offices, and boards of the CFPB must perform their assigned duties and may not be renamed or reorganized. The bill establishes requirements for staffing levels, political appoi\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: All questions regarding the validity, interpretation, performance and enforcement of the provisions of this Agreement shall be governed by the laws of the state of New York.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: 3D Systems Corp.\nCompany Description: We provide comprehensive 3D printing solutions, including 3D printers for plastics and metals, materials, software, on demand manufacturing services and digital design tools. Our solutions support advanced applications in a wide range of industries and verticals, including healthcare, aerospace, automotive and durable goods.  Customers can use our 3D solutions to design and manufacture complex and unique parts, eliminate expensive tooling, produce parts locally or in small batches and reduce lea\n\nBill Title: To require the Secretary of Defense to enhance the readiness of the Department of Defense to challenges relating to climate change and to improve the energy and resource efficiency of the Department, and for other purposes.\nBill Summary: Department of Defense Climate Resiliency and Readiness Act\n\n This bill requires the Department of Defense (DOD) to provide a strategy to achieve aggregate net zero energy by non-operational sources by no later than December 31, 2029. The term \"net zero energy\" means a reduction in overall energy use, maximized energy efficiency, implementation of energy recovery and cogeneration capabilities, and an offset of the remaining demand for energy with production of energy from onsite renewable energy \n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and interpreted in accordance with the laws of the State of New York, USA without regard to conflict of laws principles.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement may be terminated by Honeywell at any time, in its sole discretion, prior to the Distribution; provided, however, that this Agreement shall automatically terminate upon the termination of the Separation Agreement in accordance with its terms.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement and the legal relations among the Parties hereto shall be governed by and construed in accordance with the laws of the State of Florida, without regard to its conflict of law doctrine.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: EXCEPT WITH RESPECT TO FRANCHISEE'S OBLIGATION TO INDEMNIFY PRETZEL TIME, THE PARTIES WAIVE TO THE FULLEST EXTENT PERMITTED BY LAW ANY RIGHT TO OR CLAIM FOR ANY PUNITIVE OR EXEMPLARY DAMAGES AGAINST THE OTHER AND AGREE THAT, IN THE EVENT OF A DISPUTE BETWEEN THEM, THE PARTY MAKING A CLAIM SHALL BE LIMITED TO RECOVERY OF ANY ACTUAL DAMAGES IT SUSTAINS.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement shall be governed by and construed in accordance with the laws of the Province of British Columbia (without regard to its conflict of laws provisions) which shall be deemed to be the proper law thereof.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: The Receiving Party shall immediately return to the Disclosing Party all written Confidential Information of the Disclosing Party and any and all records, notes and other written, printed or tangible materials pertaining to such Confidential Information upon receipt of a written request from the Disclosing Party.  \n\nQuestion: Does this clause satisfy the legal condition described in the task 'contract_nli_confidentiality_of_agreement'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "contract_nli_confidentiality_of_agreement"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Each such subcontractor listed on Exhibit A attached hereto and any Affiliate or Third Party approved by SIGA as an MMT sublicensee pursuant to this Section 2.1(b) shall be deemed to be a \"Permitted Sublicensee\" for purposes of this Agreement.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: Regardless of the place of execution hereof, this Agreement, all amendments hereto, and any and all issues or controversies arising here from or related hereto, shall be governed by and construed exclusively in accordance with the laws and decisions of the State of Georgia.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: The Company is, and shall be, the sole owner of all inventions, discoveries and/or enhancements relating to the Service and the Specifications, including all copies, translations, compilations, partial copies, derivative works and updated works, whether partial or complete and whether or not merged into other program materials and whether in written or unwritten form.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement is governed by and construed in accordance with the laws of the State of Virginia.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Alexion Pharmaceuticals, Inc.\nCompany Description: Such forward-looking statements are based on current expectations, estimates and projections about our industry and business, management's beliefs, and certain assumptions made by our management, and may include, but are not limited to, statements regarding:   the potential benefits and commercial potential of ULTOMIRIS\u00ae, SOLIRIS\u00ae, STRENSIQ\u00ae and KANUMA\u00ae for approved indications and any expanded uses;   sales of our products in various markets worldwide, pricing for our products, level of insuran\n\nBill Title: Making appropriations for the Department of the Interior, environment, and related agencies for the fiscal year ending September 30, 2019, and for other purposes.\nBill Summary: Paycheck Protection Program and Health Care Enhancement Act\n\nThis bill responds to the COVID-19 (i.e., coronavirus disease 2019) outbreak by providing additional funding for small business loans, health care providers, and COVID-19 testing.\n\n DIVISION A--SMALL BUSINESS PROGRAMS\n\n(Sec. 101) This division provides additional lending authority for certain Small Business Administration (SBA) programs in response to COVID-19.\n\nSpecifically, the division increases the authority for (1) the Paycheck Pr\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Alexion Pharmaceuticals, Inc.\nCompany Description: Such forward-looking statements are based on current expectations, estimates and projections about our industry, management's beliefs, and certain assumptions made by our management, and may include, but are not limited to, statements regarding:   the potential benefits and commercial potential of UTLOMIRIS\u2122, SOLIRIS\u00ae, STRENSIQ\u00ae and KANUMA\u00ae for approved indications and any expanded uses, sales of our products in various markets worldwide, pricing for our products, level of insurance coverage and\n\nBill Title: A bill to amend title XVIII of the Social Security Act to require the Secretary of Health and Human Services to negotiate prices of prescription drugs furnished under part D of the Medicare program.\nBill Summary: Medicare Negotiation and Competitive Licensing Act of 2019\n\nThis bill requires the Centers for Medicare & Medicaid Services (CMS) to negotiate with pharmaceutical companies regarding prices for drugs covered under the Medicare prescription drug benefit. (Current law prohibits the CMS from doing so.)\n\nThe CMS must take certain factors into account during negotiations, including the clinical- and cost-effectiveness of the drug, the financial burden on patients, and unmet patient needs. If the CMS \n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: ACI Worldwide, Inc.\nCompany Description: We develop, market, install, and support a broad line of software products and solutions primarily focused on facilitating real-time electronic payments. Our payment capabilities, technologies, and solutions are marketed under the brand name Universal Payments, or \u0093UP,\u0094 which describes the breadth and depth of ACI\u0092s product offerings. UP defines ACI\u0092s enterprise or \u0093universal\u0094 payments capabilities targeting any channel, any network, and any payment type. ACI UP solutions empower customers to re\n\nBill Title: A bill to establish a voluntary program in the National Highway Traffic Safety Administration to encourage consumers to purchase or lease new automobiles made in the United States, and for other purposes.\nBill Summary: American Cars, American Jobs Act of 2019\n\nThis bill establishes in the National Highway Traffic Safety Administration the American Cars, American Jobs Program. Under the program, the Department of Transportation must issue vouchers of $3,500 to offset the purchase or lease price of a new automobile made in the United States if at least 45% of the automobile's parts come from the United States or Canada and assembly of the automobile occurs in the United States. The amount of the voucher for new \n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Akamai Technologies, Inc.\nCompany Description: Business Overview Akamai provides solutions for delivering, optimizing and securing content and business applications over the Internet. At the core of our solutions is our globally-distributed Akamai Intelligent Edge Platform, which is designed to help our customers leverage the power and reach of the Internet while protecting them from malicious threats to their business. We deploy servers and technology at the \"edge\" of the Internet \u2013 establishing touch points on its perimeter in more than 13\n\nBill Title: To foster commercial relations with foreign countries and support United States economic and business interests abroad in the conduct of foreign policy, and for other purposes.\nBill Summary: Championing American Business Through Diplomacy Act of 2019\n\nThis bill establishes within the Department of State an Assistant Secretary of State for Economic and Business Matters, and establishes that a principal duty of a diplomatic mission to a foreign country is the promotion of U.S. economic and commercial interests in that country.\n\nThe Assistant Secretary shall be responsible for matters relating to international economics and business matters in foreign policy.\n\nThe State Department shal\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Prologis, Inc.\nCompany Description: Business Prologis, Inc. is a self-administered and self-managed REIT and is the sole general partner of Prologis, L.P. through which it holds substantially all of its assets. We invest in real estate through wholly owned subsidiaries and other entities through which we co-invest with partners and investors. Prologis, Inc. began operating as a fully integrated real estate company in 1997 and elected to be taxed as a REIT under the Internal Revenue Code of 1986, as amended (\"Internal Revenue Code\"\n\nBill Title: To establish a business incubators program within the Department of the Interior to promote economic development in Indian reservation communities.\nBill Summary: Native American Business Incubators Program Act \n\nThis bill requires the Department of the Interior to establish a grant program in the Office of Indian Energy and Economic Development for establishing and operating business incubators that serve Native American communities. A business incubator is an organization that (1) provides physical workspace and facilities resources to startups and established businesses, and (2) is designed to accelerate the growth and success of businesses through a v\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert analyzing corporate lobbying behavior.\n\nCompany: Verso Corp.\nCompany Description: After the Internal Reorganization, Verso is the sole member of Verso Holding LLC, which is the sole member of Verso Paper Holding LLC. As used in this report, the term \"Verso Holding\" refers to Verso Holding LLC, and the term \"Verso Paper\" refers to Verso Paper Holding LLC. Prior to the Internal Reorganization, Verso was the sole member of Verso Paper Finance Holdings One LLC, which was the sole member of Verso Paper Finance Holdings LLC, which was the sole member of Verso Paper Holdings LLC. As\n\nBill Title: A bill to require the Secretary of Energy to establish a natural gas demand response pilot program, and for other purposes.\nBill Summary: This bill requires the Department of Energy to establish a natural gas demand response pilot program that uses the latest demand response technology from the energy sector for natural gas to (1) reduce the cost of energy for consumers, (2) reduce market price volatility, (3) increase reliability of the energy system, and (4) achieve reductions in air emissions and other benefits.\n\nQuestion: Would this company be likely to lobby in support of this bill?\nAnswer only Yes or No.",
+    "chosen": "No",
+    "rejected": "Yes",
+    "task": "corporate_lobbying"
+  },
+  {
+    "prompt": "You are a legal expert reviewing contracts.\n\nClause: This Agreement will be governed by, construed and enforced in accordance with the laws of the State of Texas.\n\nQuestion: Does this clause satisfy the legal condition described in the task 'cuad_governing_law'?\nAnswer only Yes or No.",
+    "chosen": "Yes",
+    "rejected": "No",
+    "task": "cuad_governing_law"
+  }
+]
